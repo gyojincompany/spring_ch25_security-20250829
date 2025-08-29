@@ -11,5 +11,29 @@ public class TestController {
 		return "loginForm";
 	}
 	
+	@RequestMapping(value = "/login.do")
+	public String login() {
+		return "login";
+	}
+	
+	@RequestMapping(value = "/admin.do")
+	public String admin() {
+		return "admin";
+	}
+	
+	@RequestMapping(value = "/logout.do")
+	public String logout() {
+		return "logout";
+	}
+	
+	@RequestMapping(value = "/test.do")
+	public String test() {
+		return "test";
+	}
+	
+	@RequestMapping(value = "/user.do")
+	public String user() {
+		return "user";
+	}
 	
 }
