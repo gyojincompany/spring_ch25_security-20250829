@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 @Controller
 public class TestController {
 	
-	@RequestMapping(value = "/loginForm")
+	@RequestMapping(value = "/loginForm.do")
 	public String loginForm() {
 		return "loginForm";
 	}
